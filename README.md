@@ -498,6 +498,7 @@
 | [1341-movie-rating](https://github.com/NANTHITHA-P/Leetcode/tree/master/1341-movie-rating) |
 | [1527-patients-with-a-condition](https://github.com/NANTHITHA-P/Leetcode/tree/master/1527-patients-with-a-condition) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/NANTHITHA-P/Leetcode/tree/master/1633-percentage-of-users-attended-a-contest) |
+| [1661-average-time-of-process-per-machine](https://github.com/NANTHITHA-P/Leetcode/tree/master/1661-average-time-of-process-per-machine) |
 | [1683-invalid-tweets](https://github.com/NANTHITHA-P/Leetcode/tree/master/1683-invalid-tweets) |
 | [1729-find-followers-count](https://github.com/NANTHITHA-P/Leetcode/tree/master/1729-find-followers-count) |
 ## Simulation
