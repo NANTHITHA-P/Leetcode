@@ -332,6 +332,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/NANTHITHA-P/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
+| [0069-sqrtx](https://github.com/NANTHITHA-P/Leetcode/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0095-unique-binary-search-trees-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0095-unique-binary-search-trees-ii) |
 | [0098-validate-binary-search-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0098-validate-binary-search-tree) |
@@ -364,6 +365,7 @@
 | [0013-roman-to-integer](https://github.com/NANTHITHA-P/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/NANTHITHA-P/Leetcode/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/NANTHITHA-P/Leetcode/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/NANTHITHA-P/Leetcode/tree/master/0069-sqrtx) |
 | [0204-count-primes](https://github.com/NANTHITHA-P/Leetcode/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/NANTHITHA-P/Leetcode/tree/master/0273-integer-to-english-words) |
@@ -583,4 +585,8 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/NANTHITHA-P/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/NANTHITHA-P/Leetcode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
