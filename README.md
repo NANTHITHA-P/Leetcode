@@ -140,6 +140,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/NANTHITHA-P/Leetcode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2256-minimum-average-difference](https://github.com/NANTHITHA-P/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/NANTHITHA-P/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2553-separate-the-digits-in-an-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/NANTHITHA-P/Leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -593,6 +594,7 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/NANTHITHA-P/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NANTHITHA-P/Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2256-minimum-average-difference](https://github.com/NANTHITHA-P/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
