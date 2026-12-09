@@ -77,6 +77,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/NANTHITHA-P/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/NANTHITHA-P/Leetcode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/NANTHITHA-P/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/NANTHITHA-P/Leetcode/tree/master/0015-3sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0037-sudoku-solver](https://github.com/NANTHITHA-P/Leetcode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/NANTHITHA-P/Leetcode/tree/master/0039-combination-sum) |
@@ -324,6 +325,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/NANTHITHA-P/Leetcode/tree/master/0015-3sum) |
 | [0056-merge-intervals](https://github.com/NANTHITHA-P/Leetcode/tree/master/0056-merge-intervals) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/NANTHITHA-P/Leetcode/tree/master/0435-non-overlapping-intervals) |
@@ -411,6 +413,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/NANTHITHA-P/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/NANTHITHA-P/Leetcode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/NANTHITHA-P/Leetcode/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/NANTHITHA-P/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/NANTHITHA-P/Leetcode/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
