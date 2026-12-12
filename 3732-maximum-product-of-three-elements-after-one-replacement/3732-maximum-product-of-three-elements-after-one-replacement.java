@@ -8,6 +8,6 @@ class Solution {
         }
         Arrays.sort(nums);
         long n1 = nums[n],n2 = nums[n-1];
-        return n1*n2*(long)Math.pow(10,5);
+        return n1*n2*100000;
     }
 }
