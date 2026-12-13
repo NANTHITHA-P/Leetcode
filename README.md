@@ -32,6 +32,7 @@
 | [0680-valid-palindrome-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0819-most-common-word](https://github.com/NANTHITHA-P/Leetcode/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/NANTHITHA-P/Leetcode/tree/master/0821-shortest-distance-to-a-character) |
+| [0848-shifting-letters](https://github.com/NANTHITHA-P/Leetcode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0925-long-pressed-name](https://github.com/NANTHITHA-P/Leetcode/tree/master/0925-long-pressed-name) |
 | [0942-di-string-match](https://github.com/NANTHITHA-P/Leetcode/tree/master/0942-di-string-match) |
@@ -129,6 +130,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/NANTHITHA-P/Leetcode/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/NANTHITHA-P/Leetcode/tree/master/0832-flipping-an-image) |
 | [0835-image-overlap](https://github.com/NANTHITHA-P/Leetcode/tree/master/0835-image-overlap) |
+| [0848-shifting-letters](https://github.com/NANTHITHA-P/Leetcode/tree/master/0848-shifting-letters) |
 | [0942-di-string-match](https://github.com/NANTHITHA-P/Leetcode/tree/master/0942-di-string-match) |
 | [0994-rotting-oranges](https://github.com/NANTHITHA-P/Leetcode/tree/master/0994-rotting-oranges) |
 | [1089-duplicate-zeros](https://github.com/NANTHITHA-P/Leetcode/tree/master/1089-duplicate-zeros) |
@@ -608,6 +610,7 @@
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/NANTHITHA-P/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0848-shifting-letters](https://github.com/NANTHITHA-P/Leetcode/tree/master/0848-shifting-letters) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NANTHITHA-P/Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2256-minimum-average-difference](https://github.com/NANTHITHA-P/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Boyer–Moore String-Search Algorithm
