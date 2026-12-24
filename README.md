@@ -401,6 +401,7 @@
 | [0204-count-primes](https://github.com/NANTHITHA-P/Leetcode/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0264-ugly-number-ii) |
 | [0273-integer-to-english-words](https://github.com/NANTHITHA-P/Leetcode/tree/master/0273-integer-to-english-words) |
+| [0319-bulb-switcher](https://github.com/NANTHITHA-P/Leetcode/tree/master/0319-bulb-switcher) |
 | [0396-rotate-function](https://github.com/NANTHITHA-P/Leetcode/tree/master/0396-rotate-function) |
 | [0492-construct-the-rectangle](https://github.com/NANTHITHA-P/Leetcode/tree/master/0492-construct-the-rectangle) |
 | [0628-maximum-product-of-three-numbers](https://github.com/NANTHITHA-P/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -642,4 +643,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/NANTHITHA-P/Leetcode/tree/master/0069-sqrtx) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/NANTHITHA-P/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
