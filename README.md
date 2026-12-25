@@ -158,6 +158,7 @@
 | [2553-separate-the-digits-in-an-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/NANTHITHA-P/Leetcode/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/NANTHITHA-P/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3477-fruits-into-baskets-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/NANTHITHA-P/Leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NANTHITHA-P/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/NANTHITHA-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -375,6 +376,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0700-search-in-a-binary-search-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NANTHITHA-P/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
+| [3477-fruits-into-baskets-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
 ## Union Find
 |  |
 | ------- |
@@ -571,6 +573,7 @@
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/NANTHITHA-P/Leetcode/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2553-separate-the-digits-in-an-array](https://github.com/NANTHITHA-P/Leetcode/tree/master/2553-separate-the-digits-in-an-array) |
 | [3360-stone-removal-game](https://github.com/NANTHITHA-P/Leetcode/tree/master/3360-stone-removal-game) |
+| [3477-fruits-into-baskets-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/NANTHITHA-P/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NANTHITHA-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/NANTHITHA-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
@@ -650,4 +653,12 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/NANTHITHA-P/Leetcode/tree/master/0319-bulb-switcher) |
+## Segment Tree
+|  |
+| ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
+## Ordered Set
+|  |
+| ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
 <!---LeetCode Topics End-->
