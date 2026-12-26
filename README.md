@@ -343,6 +343,7 @@
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/NANTHITHA-P/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/NANTHITHA-P/Leetcode/tree/master/0901-online-stock-span) |
 | [1357-apply-discount-every-n-orders](https://github.com/NANTHITHA-P/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Sorting
 |  |
@@ -528,6 +529,7 @@
 | [0394-decode-string](https://github.com/NANTHITHA-P/Leetcode/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/NANTHITHA-P/Leetcode/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0856-score-of-parentheses) |
+| [0901-online-stock-span](https://github.com/NANTHITHA-P/Leetcode/tree/master/0901-online-stock-span) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NANTHITHA-P/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/NANTHITHA-P/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NANTHITHA-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -536,6 +538,7 @@
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/NANTHITHA-P/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/NANTHITHA-P/Leetcode/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/NANTHITHA-P/Leetcode/tree/master/0901-online-stock-span) |
 | [2104-sum-of-subarray-ranges](https://github.com/NANTHITHA-P/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Database
 |  |
@@ -661,4 +664,8 @@
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/3477-fruits-into-baskets-ii) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/NANTHITHA-P/Leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
