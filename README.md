@@ -50,6 +50,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NANTHITHA-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3794-reverse-string-prefix](https://github.com/NANTHITHA-P/Leetcode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/NANTHITHA-P/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/NANTHITHA-P/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -421,6 +422,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/NANTHITHA-P/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/NANTHITHA-P/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/NANTHITHA-P/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/NANTHITHA-P/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -580,6 +582,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/NANTHITHA-P/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/NANTHITHA-P/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/NANTHITHA-P/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/NANTHITHA-P/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Enumeration
 |  |
 | ------- |
