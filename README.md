@@ -38,6 +38,7 @@
 | [0856-score-of-parentheses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0925-long-pressed-name](https://github.com/NANTHITHA-P/Leetcode/tree/master/0925-long-pressed-name) |
 | [0942-di-string-match](https://github.com/NANTHITHA-P/Leetcode/tree/master/0942-di-string-match) |
+| [1154-day-of-the-year](https://github.com/NANTHITHA-P/Leetcode/tree/master/1154-day-of-the-year) |
 | [1189-maximum-number-of-balloons](https://github.com/NANTHITHA-P/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1250-longest-common-subsequence](https://github.com/NANTHITHA-P/Leetcode/tree/master/1250-longest-common-subsequence) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/NANTHITHA-P/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -413,6 +414,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/NANTHITHA-P/Leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0812-largest-triangle-area](https://github.com/NANTHITHA-P/Leetcode/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/NANTHITHA-P/Leetcode/tree/master/0836-rectangle-overlap) |
+| [1154-day-of-the-year](https://github.com/NANTHITHA-P/Leetcode/tree/master/1154-day-of-the-year) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/NANTHITHA-P/Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/NANTHITHA-P/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/NANTHITHA-P/Leetcode/tree/master/1588-sum-of-all-odd-length-subarrays) |
