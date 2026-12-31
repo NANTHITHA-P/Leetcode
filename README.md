@@ -617,6 +617,7 @@
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/NANTHITHA-P/Leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Geometry
 |  |
 | ------- |
