@@ -38,6 +38,7 @@
 | [0848-shifting-letters](https://github.com/NANTHITHA-P/Leetcode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0856-score-of-parentheses) |
 | [0925-long-pressed-name](https://github.com/NANTHITHA-P/Leetcode/tree/master/0925-long-pressed-name) |
+| [0929-unique-email-addresses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/NANTHITHA-P/Leetcode/tree/master/0942-di-string-match) |
 | [1154-day-of-the-year](https://github.com/NANTHITHA-P/Leetcode/tree/master/1154-day-of-the-year) |
 | [1189-maximum-number-of-balloons](https://github.com/NANTHITHA-P/Leetcode/tree/master/1189-maximum-number-of-balloons) |
@@ -140,6 +141,7 @@
 | [0835-image-overlap](https://github.com/NANTHITHA-P/Leetcode/tree/master/0835-image-overlap) |
 | [0848-shifting-letters](https://github.com/NANTHITHA-P/Leetcode/tree/master/0848-shifting-letters) |
 | [0904-fruit-into-baskets](https://github.com/NANTHITHA-P/Leetcode/tree/master/0904-fruit-into-baskets) |
+| [0929-unique-email-addresses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0929-unique-email-addresses) |
 | [0942-di-string-match](https://github.com/NANTHITHA-P/Leetcode/tree/master/0942-di-string-match) |
 | [0994-rotting-oranges](https://github.com/NANTHITHA-P/Leetcode/tree/master/0994-rotting-oranges) |
 | [1089-duplicate-zeros](https://github.com/NANTHITHA-P/Leetcode/tree/master/1089-duplicate-zeros) |
@@ -233,6 +235,7 @@
 | [0748-shortest-completing-word](https://github.com/NANTHITHA-P/Leetcode/tree/master/0748-shortest-completing-word) |
 | [0819-most-common-word](https://github.com/NANTHITHA-P/Leetcode/tree/master/0819-most-common-word) |
 | [0904-fruit-into-baskets](https://github.com/NANTHITHA-P/Leetcode/tree/master/0904-fruit-into-baskets) |
+| [0929-unique-email-addresses](https://github.com/NANTHITHA-P/Leetcode/tree/master/0929-unique-email-addresses) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1189-maximum-number-of-balloons](https://github.com/NANTHITHA-P/Leetcode/tree/master/1189-maximum-number-of-balloons) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NANTHITHA-P/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
