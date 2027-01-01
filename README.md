@@ -383,6 +383,7 @@
 | [0098-validate-binary-search-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/NANTHITHA-P/Leetcode/tree/master/0278-first-bad-version) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NANTHITHA-P/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0700-search-in-a-binary-search-tree](https://github.com/NANTHITHA-P/Leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/NANTHITHA-P/Leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -683,4 +684,8 @@
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/NANTHITHA-P/Leetcode/tree/master/0901-online-stock-span) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/NANTHITHA-P/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
